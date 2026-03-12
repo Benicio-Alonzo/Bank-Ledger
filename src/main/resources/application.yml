@@ -1,0 +1,14 @@
+server:
+  port: 8086
+
+spring:
+  application:
+    name: ledgerlock
+  datasource:
+    url: jdbc:postgresql://localhost:5434/ledger_db
+    username: banker
+    password: securepass
+  jpa:
+    hibernate:
+      ddl-auto: update
+    show-sql: true
